@@ -3,9 +3,9 @@ import { z } from 'zod';
 
 export const getContact = tool({
   description:
-    'This tool show a my contact informations.',
-  parameters: z.object({}),
+    'This tool show my contact informations.',
+  parameters: z.preprocess((val) => val ?? {}, z.object({})),
   execute: async () => {
-    return "Here is my contact informations above, Feel free to contact me I will be happy to answer you 😉";
+    return "Here is my contact information above. Feel free to reach out — I'd be happy to connect!";
   },
 });

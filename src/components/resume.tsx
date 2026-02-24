@@ -6,19 +6,17 @@ import { ArrowDownToLine, Download, Eye, File } from 'lucide-react';
 import Image from 'next/image';
 
 export function Resume() {
-  // Resume details
   const resumeDetails = {
-    title: "Raphael's Resume",
-    description: 'Full Stack Developer • AI Specialist',
+    title: "Dipanshu's Resume",
+    description: 'Senior Full-Stack Engineer • Barco',
     fileType: 'PDF',
-    lastUpdated: 'March 2025',
-    fileSize: '0.5 MB',
-    previewImageSrc: '/resume_giraud_preview.png',
-    downloadUrl: '/resume_giraud.pdf',
+    lastUpdated: 'February 2026',
+    fileSize: '0.1 MB',
+    previewImageSrc: '/resume_dipanshu_preview.png',
+    downloadUrl: '/resume_dipanshu.pdf',
   };
 
   const handleDownload = () => {
-    // Create a link element
     const link = document.createElement('a');
     link.href = resumeDetails.downloadUrl;
     link.download = resumeDetails.downloadUrl.split('/').pop() || 'resume.pdf';
@@ -37,7 +35,6 @@ export function Resume() {
         transition={{ duration: 0.0, ease: 'easeOut' }}
         whileHover={{ scale: 1.01 }}
       >
-        {/* Details area (bottom part) */}
         <div className="p-5">
           <div className="flex items-center justify-between">
             <div>
@@ -56,7 +53,6 @@ export function Resume() {
               </div>
             </div>
 
-            {/* Download indicator */}
             <motion.div
               className="flex h-10 w-10 items-center justify-center rounded-full bg-black text-primary-foreground group-hover:bg-black/80"
               initial={{ scale: 1 }}

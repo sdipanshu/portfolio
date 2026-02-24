@@ -13,40 +13,38 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Toukoum Portfolio",
-  description: "Interactive portfolio with an AI-powered Memoji that answers questions about me, my skills, and my experience",
+  title: "Dipanshu Sharma Portfolio",
+  description: "Interactive AI-powered portfolio showcasing my skills, experience, and projects",
   keywords: [
-    "Toukoum", 
-    "Portfolio", 
-    "Developer", 
-    "AI", 
-    "Interactive", 
-    "Memoji", 
-    "Web Development",
-    "Full Stack",
+    "Dipanshu Sharma",
+    "Portfolio",
+    "Senior Software Engineer",
+    "Full Stack Developer",
+    "AI",
+    "Interactive",
+    "Node.js",
+    "TypeScript",
     "Next.js",
     "React"
   ],
   authors: [
     {
-      name: "Toukoum",
-      url: "https://toukoum.fr",
+      name: "Dipanshu Sharma",
+      url: "https://www.linkedin.com/in/sdipanshu/",
     },
   ],
-  creator: "Toukoum",
+  creator: "Dipanshu Sharma",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://toukoum.fr",
-    title: "Toukoum Portfolio",
-    description: "Interactive portfolio with an AI-powered Memoji that answers questions about me",
-    siteName: "Toukoum Portfolio",
+    title: "Dipanshu Sharma Portfolio",
+    description: "Interactive AI-powered portfolio showcasing my skills, experience, and projects",
+    siteName: "Dipanshu Sharma Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Toukoum Portfolio",
-    description: "Interactive portfolio with an AI-powered Memoji that answers questions about me",
-    creator: "@toukoum",
+    title: "Dipanshu Sharma Portfolio",
+    description: "Interactive AI-powered portfolio showcasing my skills, experience, and projects",
   },
   icons: {
     icon: [

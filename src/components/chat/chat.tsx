@@ -163,7 +163,12 @@ const Chat = () => {
         videoRef.current.pause();
       }
       console.error('Chat error:', error.message, error.cause);
-      toast.error(`Error: ${error.message}`);
+      // Show user-friendly message for rate limits
+      if (error.message?.toLowerCase().includes('rate limit')) {
+        toast.error('Too many requests — please wait a few seconds and try again.');
+      } else {
+        toast.error('Something went wrong. Please try again in a moment.');
+      }
     },
     onToolCall: (tool) => {
       const toolName = tool.toolCall.toolName;
@@ -289,7 +294,7 @@ const Chat = () => {
             animationDuration={1.5}
             label="Star"
             size={'sm'}
-            repoUrl="https://github.com/toukoum/portfolio"
+            repoUrl="" // TODO: Add Dipanshu's GitHub repo URL
           />
         </div>
       </div>
@@ -393,12 +398,12 @@ const Chat = () => {
           </div>
         </div>
         <a
-          href="https://x.com/toukoumcode"
+          href="https://www.linkedin.com/in/sdipanshu/"
           target="_blank"
           rel="noopener noreferrer"
           className="fixed right-3 bottom-0 z-10 mb-4 hidden cursor-pointer items-center gap-2 rounded-xl px-4 py-2 text-sm hover:underline md:block"
         >
-          @toukoum
+          @Dipanshu
         </a>
       </div>
     </div>

@@ -7,40 +7,25 @@ import { ChevronRight } from 'lucide-react';
 export function Contact() {
   // Contact information
   const contactInfo = {
-    name: 'Raphael Giraud',
-    email: 'raphaelgiraud12@gmail.com',
-    handle: '@Raphael.Giraud',
+    name: 'Dipanshu Sharma',
+    email: 'dipanshu.iitd@gmail.com',
+    handle: '@Dipanshu Sharma',
+    phone: '+91 7021407447',
     socials: [
       {
         name: 'LinkedIn',
-        url: 'https://www.linkedin.com/in/raphael-giraud-60939519a/',
-      },
-      {
-        name: 'Youtube',
-        url: 'https://www.youtube.com/@toukoum',
-      },
-      {
-        name: 'Instagram',
-        url: 'https://www.instagram.com/raphael.giraud/',
-      },
-      {
-        name: 'Discord',
-        url: 'https://discord.com/users/toukoum',
+        url: 'https://www.linkedin.com/in/sdipanshu/',
       },
       {
         name: 'Github',
-        url: 'https://github.com/toukoum',
-      },
-      {
-        name: 'X',
-        url: 'https://x.com/toukoumcode',
+        url: '', // TODO: Add GitHub URL
       },
     ],
   };
 
   // Function to handle opening links
   const openLink = (url: string) => {
-    window.open(url, '_blank', 'noopener,noreferrer');
+    if (url) window.open(url, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -68,6 +53,11 @@ export function Contact() {
               </span>
               <ChevronRight className="h-5 w-5 text-blue-500 transition-transform duration-300 group-hover:translate-x-1" />
             </div>
+          </div>
+
+          {/* Phone */}
+          <div className="mb-5">
+            <span className="text-muted-foreground text-sm">{contactInfo.phone}</span>
           </div>
 
           {/* Social Links */}

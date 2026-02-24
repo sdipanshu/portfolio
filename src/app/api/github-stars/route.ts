@@ -1,5 +1,6 @@
 export async function GET(req: Request) {
-  const res = await fetch('https://api.github.com/repos/toukoum/portfolio', {
+  // TODO: Update with Dipanshu's GitHub repo
+  const res = await fetch('https://api.github.com/repos/placeholder/portfolio', {
     headers: {
       Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
     },

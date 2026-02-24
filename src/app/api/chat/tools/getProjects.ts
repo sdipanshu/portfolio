@@ -1,13 +1,11 @@
-
 import { tool } from "ai";
 import { z } from "zod";
 
-
 export const getProjects = tool({
   description:
-    "This tool will show a list of all projects made by Raphael",
-  parameters: z.object({}),
+    "This tool will show a list of projects. Note: projects section is currently being updated with Dipanshu's projects.",
+  parameters: z.preprocess((val) => val ?? {}, z.object({})),
   execute: async () => {
-    return "Here are all the projects made by Raphael (above)! Don't hesitate to ask me more about them! (don't ";
+    return "My projects section is being updated. In the meantime, feel free to ask about my professional experience at Barco or my technical skills!";
   },
 });

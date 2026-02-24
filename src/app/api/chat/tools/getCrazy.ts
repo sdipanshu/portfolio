@@ -1,13 +1,11 @@
-
 import { tool } from "ai";
 import { z } from "zod";
 
-
 export const getCrazy = tool({
   description:
-    "This tool will the craziest thing I've ever done. use it when the user ask someting like : 'What the craziest thing you've ever done?'",
-  parameters: z.object({}),
+    "This tool shows interesting facts or hobbies. Currently being updated with Dipanshu's content.",
+  parameters: z.preprocess((val) => val ?? {}, z.object({})),
   execute: async () => {
-    return "Above is a photo of Me On top of Mont Blanc, the highest mountain in the Alps and the highest in Europe. I made it with a friends of mine without guide, it was a great experience! You can see the 80km/h of wind on the photo! I made a youtube video of this adventure here: https://www.youtube.com/watch?v=rufGMSgzUOk&ab_channel=Toukoum";
+    return "This section is being updated! In the meantime, ask me about my experience scaling enterprise systems to handle 2B+ events/hour at Barco — that's pretty wild in itself!";
   },
 });

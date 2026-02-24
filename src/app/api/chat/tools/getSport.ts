@@ -1,13 +1,11 @@
-
 import { tool } from "ai";
 import { z } from "zod";
 
-
 export const getSports = tool({
   description:
-    "This tool will show some photos of Raphael doing sports",
-  parameters: z.object({}),
+    "This tool shows hobbies and interests. Currently being updated with Dipanshu's content.",
+  parameters: z.preprocess((val) => val ?? {}, z.object({})),
   execute: async () => {
-    return "Here my best pictures of me doing sports!";
+    return "This section is being updated! Feel free to ask about my skills or work experience instead.";
   },
 });
